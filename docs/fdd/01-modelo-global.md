@@ -58,7 +58,7 @@ classDiagram
 
 ## Regras de negócio propostas (ainda não implementadas)
 
-- Nenhum agregado é exibido com menos de N respostas (N sugerido: 5).
+- Nenhum agregado é exibido com menos de N = 5 respostas (confirmado).
 - Participante vê só o próprio resultado individual.
 - Facilitador precisa estar autenticado para acessar o app.
 - Histórico de resultados por ciclo, para comparação entre ciclos (Fase 3).
