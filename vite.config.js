@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Local: `vercel dev` serves /api; with plain `npm run dev`, point the proxy to it.
+// Dev local: `npx netlify dev` serve o front e as funções na porta 8888.
 export default defineConfig({
   plugins: [react()],
-  server: { proxy: { '/api': 'http://localhost:3000' } }
+  server: { proxy: { '/api': 'http://localhost:8888' } }
 })
